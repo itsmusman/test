@@ -1,20 +1,18 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
-  theme: {
-    extend: {},
-    screens: {
-      xs: "340px",
-      sm: "640px",
-      md: "768px",
-      lg: "1024px",
-      "2xl": "1536px",
-    },
-    borderWidth: {
-      1: "1px",
-      0: "0px",
-      2: "2px",
-    },
+export const content = ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"];
+export const theme = {
+  extend: {},
+  screens: {
+    xs: "340px",
+    sm: "640px",
+    md: "768px",
+    lg: "1024px",
+    "2xl": "1536px",
   },
-  plugins: [require("tailwind-typography-style")],
+  borderWidth: {
+    1: "1px",
+    0: "0px",
+    2: "2px",
+  },
 };
+export const plugins = [import("tailwind-typography-style")];
